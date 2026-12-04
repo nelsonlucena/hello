@@ -54,3 +54,8 @@ src/
 3. Co-Pilot: endpoint de streaming (SSE) que devolve `answer`, `sql`, `rows` e `citations` no mesmo shape de `CopilotAnswer`.
 4. Flow: o disparo real e a assinatura HMAC ficam no backend; o frontend só exibe a trilha.
 5. Auth (SSO/OIDC) e RBAC por persona (CFO, COO, Ops, Ouvidoria).
+
+## Capturas
+
+![Cockpit BAU](docs/cockpit.png)
+![TACTUS Twin](docs/twin.png)
